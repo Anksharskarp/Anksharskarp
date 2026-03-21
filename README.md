@@ -1,6 +1,6 @@
 ### Hey there! 👋
 
-I'm a multiplatform developer. Check out my personal website at: [williamzhang.tech](https://williamzhang.tech)
+I'm a multiplatform developer. Check out my personal website at: [anksharskarp.github.io](https://anksharskarp.github.io)
 
 ### Projects
 
