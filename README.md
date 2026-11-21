@@ -4,8 +4,8 @@ I'm a multiplatform developer. Check out my personal website at: [anksharskarp.g
 
 ### Projects
 
-#### Anthracite
-  Real estate data aggregator that helps renters and first-time homeowners find safe and affordable housing.
+#### Device Sensor Atlas
+  React Native library (published on npm) that provides a convenient sensor interface that can turn mobile devices into lab sensor hubs.
 #### Qlinik
   Medical dashboard for clinicians to manage patient appointments, medical records, and active prescriptions in a secure cloud environment.
 #### Ecofriend
