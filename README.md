@@ -12,8 +12,6 @@ I study computer science and math at Purdue. I work on single-photon cameras in 
 
 ### Fall 2026
 
-In CS 473 my team tried to [give partial credit for wrong SQL queries](https://anksharskarp.github.io/blog/sql-partial-credit/). One test I liked was adding `AND 1 = 1` to a filter and seeing if the score changed.
-
 I also took differential equations and built a [plotter](https://anksharskarp.github.io/tools/). Try the damped oscillator with the damping set to zero. [Euler’s method still draws a spiral.](https://anksharskarp.github.io/blog/euler-spiral/)
 
 ### Earlier
