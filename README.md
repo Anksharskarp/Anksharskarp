@@ -6,7 +6,7 @@ I study computer science and math at Purdue. I work on single-photon cameras wit
 
 ### Sensor Atlas
 
-I wanted to see how well I could time a pendulum with my phone. I ended up publishing two npm packages. You can [try the recording](https://anksharskarp.github.io/device-sensor-atlas/experiments/ten-swings/) in your browser or [open the source](https://github.com/Anksharskarp/device-sensor-atlas).
+I built [Sensor Atlas](https://github.com/Anksharskarp/device-sensor-atlas) to run physics experiments on my phone. You can [time a pendulum](https://anksharskarp.github.io/device-sensor-atlas/experiments/ten-swings/) in your browser using a sample recording.
 
 - [`@anksharskarp/sensor-atlas-core`](https://www.npmjs.com/package/@anksharskarp/sensor-atlas-core) records timestamped readings, measures periods and pulse widths, and integrates signals while tracking gaps.
 - [`@anksharskarp/sensor-atlas-react-native`](https://www.npmjs.com/package/@anksharskarp/sensor-atlas-react-native) adds live plots, recording controls and a two-cursor inspector.
@@ -15,7 +15,7 @@ I wanted to see how well I could time a pendulum with my phone. I ended up publi
 
 | Project | What I worked on |
 | --- | --- |
-| [Photon arrival lab](https://github.com/Anksharskarp/Passive-Ultra-Wideband-and-Photon-Cameras) | Simulating the timestamps a single-photon detector records and looking for periodic signals in them. |
+| [Photon arrival lab](https://github.com/Anksharskarp/Passive-Ultra-Wideband-and-Photon-Cameras) | I simulate a single pixel and compare the photons that reach it with the ones the detector records. |
 | [Asymptotic](https://github.com/EnscriptDev/Asymptotic) | A Rust launcher for Minecraft with an offline map viewer and tools for timing redstone circuits. |
 | [Pip](https://github.com/Anksharskarp/Safer-Food-Choices) | An offline food guide for looking up ingredients, comparing foods and planning meals. |
 | [Finmath](https://github.com/Boiler-Quant/finmath) | C++ time series and options pricing code with Python bindings, built with Boiler Quant at Purdue. |
@@ -28,6 +28,14 @@ I wanted to see how well I could time a pendulum with my phone. I ended up publi
 - [Euler’s method](https://anksharskarp.github.io/blog/euler-spiral/) · A quick check for a numerical solver
 - [Video calls and session expiry](https://anksharskarp.github.io/blog/keeping-a-call-alive/) · What happens when a login expires mid-call
 
-### Earlier work
+### Purdue Stack
 
-I worked on search for instructional videos at Stesso AI and studied fracture risk at Penn. At Purdue Stack I led work on a desktop interface for SeisGo, a Python package for seismic analysis. [Experience](https://anksharskarp.github.io/#experience)
+- **Fall 2026 · Anu** — We built a cloud dashboard for growers to monitor container farms remotely. It sends real-time alerts by email and text.
+- **Spring 2026 · The Peer Network** — I joined the mobile team through Purdue Stack, stayed on over the summer and still work on booking and video calls.
+- **Fall 2025 · Professor Xiaotao Yang** — As a Full-Stack Developer, I worked on an interactive desktop app for exploring seismic and geospatial data. I built the Electron interface and added Fourier series analysis to SeisGo.
+
+[Purdue Stack projects](https://www.purduestack.org/projects) · [Full experience](https://anksharskarp.github.io/#experience)
+
+### Research
+
+At Purdue I study how timing errors affect the signals we can recover from single-photon cameras. Previously, I worked on search for instructional videos at Stesso AI and studied fracture risk in Prof. Chamith Rajapakse’s lab at Penn.
